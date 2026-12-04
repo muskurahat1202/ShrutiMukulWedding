@@ -251,7 +251,7 @@
           <div>
             <p class="sf-kicker">Official Poster</p>
             <h2 id="logo-h">Our story, in one monogram</h2>
-            <p>Seattle skyline, a marigold toran, our love for painting, gaming, badminton and cycling, and the laptops where it all began.</p>
+            <p>Lotus blooms, the Seattle skyline, our bike rides, painting, gaming and badminton, and the laptops where it all began.</p>
             <a class="sf-btn info" href="assets/logo.png" download>Download monogram</a>
           </div>
         </section>
@@ -305,7 +305,7 @@
     <div class="sf-player" id="player" role="dialog" aria-modal="true" aria-label="Trailer" hidden></div>
     <div class="sf-toast" role="status" aria-live="polite"></div>`;
 
-    $("#logo-art").innerHTML = window.MSLogo({ animate: true });
+    $("#logo-art").innerHTML = `<img src="assets/logo-web.jpg" alt="Shruti and Mukul wedding monogram" width="900" height="926">`;
     $("#ics").addEventListener("click", cal.ics);
     wireNav(); wireRows(); wireModal(); wireTrailer();
 
